@@ -9,17 +9,17 @@ webapp/.env.*.local
 
 
 # Backend (Python)
-Database_API/**/__pycache__/
-Database_API/**/*.py[cod]
-Database_API/.venv/
-Database_API/venv/
+Databas_API/**/__pycache__/
+Databas_API/**/*.py[cod]
+Databas_API/.venv/
+Databas_API/venv/
 
 
 # Environment variables / secrets
 
 # Backend secrets
-Database_API/.env
-Database_API/**/.env
+Databas_API/.env
+Databas_API/**/.env
 
 # Root environment files
 .env
@@ -28,8 +28,8 @@ Database_API/**/.env
 
 # PostgreSQL
 
-Database_API/postgres_data/
-Database_API/pgdata/
+Databas_API/postgres_data/
+Databas_API/pgdata/
 
 
 # Logs
