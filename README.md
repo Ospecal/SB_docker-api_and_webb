@@ -1,32 +1,32 @@
-# Quickstart
+## Quickstart
 
 Once you have the necessary programs.
 In bash/powershell navigate to the /Databas_API/ folder and type:
-```text
+```bash
 Docker compose up -d --build
 ```
 To start the docker image and then:
-```
+```bash
 docker compose --profile simulator up -d --build
 ```
 To start the simulators. This is only necessary the first time, next time you can instead type:
-```
+```bash
 docker compose --profile simulator up -d
 ```
 To start both the api and simulators.
 
 In order to stop the api and simulators type:
-```
+```bash
 docker compose --profile simulator down
 ```
 
 Then navigate to the webbapp/frontend/ folder and type:
-```
+```bash
 npm run dev
 ```
-to start the development server.
+to start the development server on http://localhost:5173
 
-To exit it press Ctrl+C
+To close it press Ctrl+C (in bash)
 
 
 # Sensor Monitoring System
@@ -100,6 +100,11 @@ Build and start the services:
 docker compose up -d --build
 ```
 
+To start the simulators.
+
+```bash
+docker compose --profile simulator up -d --build
+```
 Check that the containers are running:
 
 ```bash
@@ -115,7 +120,7 @@ docker compose logs -f
 To stop the services:
 
 ```bash
-docker compose down
+docker compose --simulator down
 ```
 
 To stop the services and remove the database volume (WARNING: deletes persisted database data if the volume is removed):
