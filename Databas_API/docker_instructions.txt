@@ -1,0 +1,32 @@
+
+Start Database and API:
+
+	-	Docker compose up -d --build
+
+Start simulator:
+
+	-	docker compose --profile simulator up -d --build
+
+Stop everything:
+
+	-	docker compose --profile simulator down
+
+Restart everything:
+
+	-	docker compose --profile simulator up -d
+
+_____________________________________________________________________________________
+
+Stop only simulator:
+
+	-	docker compose --profile simulator stop simulator
+
+Restart simulator:
+
+	-	docker compose --profile simulator start simulator
+
+_____________________________________________________________________________________
+
+Delete stored data:
+
+	-	docker compose down -v
