@@ -15,11 +15,18 @@ docker compose --profile simulator up -d
 ```
 To start both the api and simulators.
 
+In order to stop the api and simulators type:
+```
+docker compose --profile simulator down
+```
+
 Then navigate to the webbapp/frontend/ folder and type:
 ```
 npm run dev
 ```
 to start the development server.
+
+To exit it press Ctrl+C
 
 
 # Sensor Monitoring System
