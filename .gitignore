@@ -1,0 +1,49 @@
+
+
+
+# Frontend (Vite / Node.js)
+webapp/node_modules/
+webapp/dist/
+webapp/.env.local
+webapp/.env.*.local
+
+
+# Backend (Python)
+Database_API/**/__pycache__/
+Database_API/**/*.py[cod]
+Database_API/.venv/
+Database_API/venv/
+
+
+# Environment variables / secrets
+
+# Backend secrets
+Database_API/.env
+Database_API/**/.env
+
+# Root environment files
+.env
+.env.local
+
+
+# PostgreSQL
+
+Database_API/postgres_data/
+Database_API/pgdata/
+
+
+# Logs
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+
+# IDE / Editor
+.vscode/
+.idea/
+
+
+# Operating system
+.DS_Store
+Thumbs.db
